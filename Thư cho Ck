@@ -1,0 +1,68 @@
+index.html<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Giang 💌</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff0f5;
+      text-align: center;
+      padding: 50px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 15px 25px;
+      border: none;
+      border-radius: 15px;
+      background: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Happy Birthday & Valentine 💝</h1>
+
+    <p>
+      Giang à,  
+      cảm ơn anh vì đã ở bên em.  
+      Hôm nay là sinh nhật anh nên em làm cái này để anh bất ngờ hehe 😚  
+    </p>
+
+    <p>
+      Em yêu anh nhiều lắm 💍  
+    </p>
+
+    <button onclick="alert('Bất ngờ chưa Fiancé 😆💘')">
+      Bấm thử đi 🎁
+    </button>
+  </div>
+</body>
+</html>
